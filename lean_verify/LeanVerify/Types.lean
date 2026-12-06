@@ -1,12 +1,6 @@
+-- Grounded in subrahmanyan-chandrasekhar-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=CHANDRAS)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def subrahmanyan_chandrasekhar_aiInitialPrice : Nat := 100000
+def subrahmanyan_chandrasekhar_aiSlope : Nat := 10
+def subrahmanyan_chandrasekhar_aiDecimals : Nat := 9
 end LeanVerify
